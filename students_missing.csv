@@ -1,0 +1,8 @@
+id,name,class_name,gender,attendance_rate,phone
+1,Nguyen Van A,CNTT 1,Nam,0.9,0123456789
+2,Tran Thi B,CNTT 2,,0.8,
+3,Le Van C,CNTT 3,Nam,,0987654321
+4,Pham Thi D,CNTT 1,Nữ,0.95,
+5,Hoang Van E,CNTT 2,,,
+6,Do Thi F,CNTT 3,Nữ,0.85,0911222333
+7,Vu Van G,CNTT 1,,0.88,

@@ -1,0 +1,12 @@
+student_id,full_name,attendance_rate,is_outlier
+1,Nguyen Van A,0.85,False
+2,Tran Thi B,0.9,False
+3,Le Van C,0.88,False
+4,Pham Thi D,0.92,False
+5,Hoang Van E,0.87,False
+6,Do Thi F,0.89,False
+7,Vu Van G,0.91,False
+8,Nguyen Thi H,0.86,False
+9,Tran Van I,0.84,False
+10,Le Thi K,0.2,True
+11,Pham Van L,1.2,True

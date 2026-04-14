@@ -1,0 +1,8 @@
+﻿student_id,full_name,class_name,gender,email,phone,birth_date,score_python,attendance_rate,level,is_outlier
+1,Nguyen Van A,CNTT 1,Nam,nguyenvana@gmail.com,0123456789,2003-05-12,8.5,0.9,Giỏi,False
+2,Tran Thi B,CNTT 2,Không rõ,,0987654321,,8.5,0.8,Giỏi,False
+3,Le Van C,CNTT 3,Nam,,0912345678,,8.5,0.9,Giỏi,False
+4,Pham Thi D,CNTT 1,Nữ,phamthid@gmail.com,0909123456,2003-08-15,9.0,0.95,Giỏi,False
+5,Hoang Van E,CNTT 2,Không rõ,hoangvane@gmail.com,123456,,8.5,0.9,Giỏi,False
+6,Do Thi F,CNTT 3,Nữ,dothif@gmail.com,0978123456,,7.5,0.85,Khá,False
+7,Vu Van G,CNTT 1,Nam,,09888999,2002-01-01,8.5,1.2,Giỏi,True

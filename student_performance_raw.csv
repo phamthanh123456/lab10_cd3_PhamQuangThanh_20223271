@@ -1,0 +1,9 @@
+student_id,full_name,class_name,gender,email,phone,birth_date,score_python,attendance_rate
+1,  nguyen   van a  ,cntt1,nam,nguyenvana@gmail.com,0123-456-789,12/05/2003,8.5,0.9
+2,TRAN thi b,CNTT-2,,tranthib@@gmail.com,0987 654 321,31-04-2002,11,0.8
+3,le   van   c, cntt 3 ,Nam,levanc@gmail,0912.345.678,2001/07/15,-2,
+4,pham thi d,CNTT1 , NỮ,phamthid@gmail.com,(0909)123456,15/08/2003,9,0.95
+5,  hoang van e  ,cntt-2,,hoangvane@gmail.com,abc123456,not_a_date,, 
+6,do thi f,CNTT3,Nữ,dothif@gmail.com,0978123456,29/02/2001,7.5,0.85
+7,vu van g, CNTT 1 ,NAM,vu@domain,09xx888999,01/01/2002,15,1.2
+1,  nguyen   van a  ,cntt1,nam,nguyenvana@gmail.com,0123-456-789,12/05/2003,8.5,0.9
